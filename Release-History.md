@@ -1,4 +1,4 @@
-## v0.1 â€” The Gathering Storm
+## v0.1 - The Gathering Storm
 
 The first public release of Project Eldrin.
 
