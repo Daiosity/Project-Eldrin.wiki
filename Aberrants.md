@@ -1,5 +1,3 @@
-# Aberrants
-
 `Aberrants` is the current public working name for apex Eldrin entities.
 
 ## Public Notes

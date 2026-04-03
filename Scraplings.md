@@ -1,5 +1,3 @@
-# Scraplings
-
 Scraplings are small, chaotic Eldrin creatures known for swarming behavior.
 
 ## Public Notes

@@ -1,5 +1,3 @@
-# World
-
 Project Eldrin takes place in the ruins of an advanced civilization broken by catastrophe.
 
 Towering cities have collapsed into graveyards of metal, concrete, and overgrowth. Nature has reclaimed what it can. What remains belongs to storms, scavengers, and things changed by Eldrin.

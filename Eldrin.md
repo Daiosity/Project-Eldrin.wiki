@@ -1,5 +1,3 @@
-# Eldrin
-
 Eldrin is the force at the center of Project Eldrin.
 
 Its full origin remains unknown in the public canon so far, but its effects are clear enough to shape the world that remains.

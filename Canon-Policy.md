@@ -1,5 +1,3 @@
-# Canon Policy
-
 Project Eldrin welcomes reader discussion, theories, and fan ideas.
 
 ## Rule

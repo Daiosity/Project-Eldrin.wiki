@@ -1,5 +1,3 @@
-# Operators
-
 Operators are elite fighters trained to confront Eldrin-related threats.
 
 ## Public Facts

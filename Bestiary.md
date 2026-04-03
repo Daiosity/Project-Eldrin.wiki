@@ -1,5 +1,3 @@
-# Bestiary
-
 Publicly available creature pages:
 
 - [[Scraplings]]

@@ -1,5 +1,3 @@
-# Characters
-
 Publicly available character pages:
 
 - [[Kaeden]]

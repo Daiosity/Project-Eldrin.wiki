@@ -1,5 +1,3 @@
-# Dax
-
 Dax is an SS-Rank Operator who fights with dual daggers.
 
 ## Public Profile
